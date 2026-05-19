@@ -78,7 +78,7 @@
     "vitepress": "^1.6.4",
     "vitest": "^3.2.4",
     "vue-tsc": "^3.2.5",
-    "vuepress": "^2.0.0-rc.24",
+    "vuepress": "^2.0.0-rc.30",
     "vuetify-nuxt-module": "^0.19.4"
   },
   "overrides": {
