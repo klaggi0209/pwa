@@ -38,7 +38,7 @@
     "plop": "^4.0.5"
   },
   "devDependencies": {
-    "@eslint/js": "^9.34.0",
+    "@eslint/js": "^10.0.1",
     "@types/inquirer": "^9.0.9",
     "@types/node": "^24.9.1",
     "@typescript-eslint/eslint-plugin": "^8.53.1",
